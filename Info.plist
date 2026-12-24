@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+<key>CFBundleDisplayName</key><string>Jarvis</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>UILaunchScreen</key><dict/>
+<key>NSMicrophoneUsageDescription</key><string>Pentru comenzi vocale.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Pentru transcrierea comenzilor.</string>
+<key>NSFaceIDUsageDescription</key><string>Pentru acțiuni protejate.</string>
+<key>LSApplicationQueriesSchemes</key><array><string>youtube</string></array>
+<key>CFBundleURLTypes</key><array><dict>
+<key>CFBundleURLSchemes</key><array><string>jarvis</string></array>
+</dict></array>
+<key>NSSupportsLiveActivities</key><true/>
+</dict></plist>
